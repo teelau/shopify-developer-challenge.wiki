@@ -33,6 +33,16 @@ Create products by inserting records into the database
 ### Example:
 
  `POST /products`
- `JSON body: {title: , price: , inventory_count:}
+ `JSON body: {title: <string>, price: <float>, inventory_count: <int>}
 
 Return JSON object of product with product_id 4
+
+# Create Shopping Cart
+`/shopping_carts`
+
+### Method Header
+`POST`
+
+### Example:
+ `POST /shopping_carts`
+
