@@ -62,8 +62,18 @@ Add products to the shopping cart based on `product_id` and specify the cart bas
 `PUT`
 
 ### Example:
- `PUT /shopping_carts?cart=<cart_id>&product=<product_id>`
+ `PUT /shopping_carts?cart=44&product=55`
 
-Return status for successful or unsuccessful addition of products to a shopping cart
+Return status for successful or unsuccessful addition of a specified product with `product_id`: 55 to a specified cart with `cart_id`: 44
 
-# 
+# Retrieve total cost of products in a shopping cart
+`/shopping_carts/total?cart=<int>`
+
+Return the sum of the total cost of all products currently in the specified shopping cart
+### Method Header
+`GET`
+
+### Example:
+ `GET /shopping_carts?cart=23`
+
+Return the cost of all products currently in cart with `cart_id`: 23
