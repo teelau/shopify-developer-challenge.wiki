@@ -33,7 +33,10 @@ Create products by inserting records into the database
 ### Example:
 
  `POST /products`
- `JSON body: {title: <string>, price: <float>, inventory_count: <int>}
+
+ `JSON body: {title: <string>, price: <float>, inventory_count: <int>}`
+
+Return `product_id` of new inserted product
 
 Return JSON object of product with product_id 4
 
