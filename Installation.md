@@ -13,7 +13,7 @@ All requirements for running and developing the project locally with Docker and 
 
 The project app will run on `localhost:5000` by default
 
-The project database will run on `localhost:3066` by default
+The project database will run on `localhost:3306` by default
 
 API endpoints can be tested with `curl` command or Postman (or your API development tool of choice) 
 Refer to the [documentation](https://github.com/teelau/shopify-developer-challenge/wiki/API-Documentation) for details
