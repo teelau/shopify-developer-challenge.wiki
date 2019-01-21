@@ -38,14 +38,27 @@ Create products by inserting records into the database
 
 Return `product_id` of new inserted product
 
-Return JSON object of product with product_id 4
-
 # Create Shopping Cart
 `/shopping_carts`
 
+Create a new shopping cart and retrieve id of the newly created cart
 ### Method Header
 `POST`
 
 ### Example:
  `POST /shopping_carts`
+
+Return `shopping_cart_id` of new created shopping cart
+
+# Add Products to an existing Shopping Cart
+`/shopping_carts`
+
+Add products to the shopping cart based on `product_id` and specify the cart based on `cart_id`
+### Method Header
+`PUT`
+
+### Example:
+ `PUT /shopping_carts?cart=<cart_id>&product=<product_id>`
+
+Return status for successful or unsuccessful addition of products to a shopping cart
 
