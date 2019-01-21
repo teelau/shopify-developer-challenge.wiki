@@ -1,6 +1,8 @@
 # Query products
 ### Endpoint
 `/products`
+`/products?product_id=<int>`
+`/products?available=<bool>`
 
 Query the database for available products or products in stock
 
@@ -51,7 +53,7 @@ Create a new shopping cart and retrieve id of the newly created cart
 Return `shopping_cart_id` of new created shopping cart
 
 # Add Products to an existing Shopping Cart
-`/shopping_carts`
+`/shopping_carts?cart=<int>&product=<int>`
 
 Add products to the shopping cart based on `product_id` and specify the cart based on `cart_id`
 ### Method Header
@@ -62,3 +64,4 @@ Add products to the shopping cart based on `product_id` and specify the cart bas
 
 Return status for successful or unsuccessful addition of products to a shopping cart
 
+# 
