@@ -6,4 +6,4 @@ https://github.com/teelau/shopify-developer-challenge/wiki/Installation
 
 For detailed API description:
 
-https://github.com/teelau/shopify-developer-challenge/wiki/API-Endpoints
+https://github.com/teelau/shopify-developer-challenge/wiki/API-Documentation
