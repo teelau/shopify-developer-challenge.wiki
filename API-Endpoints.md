@@ -1,9 +1,13 @@
-# /products
-## Query and create products in the shop
+# Query products
+### Endpoint
+`/products`
+
+Query the database for available products or products in stock
+
 ### Method Header
 `GET`
 
-Example:
+### Example:
 
  `GET /products?product_id=4`
 
@@ -17,5 +21,18 @@ Return a list of all products in the shop database
 
 Return a list of all products in stock in the shop database
 
-# /purchase
-## 
+# Create products
+### Endpoint
+`/products`
+
+Create products by inserting records into the database
+
+### Method Header
+`POST`
+
+### Example:
+
+ `POST /products`
+ `JSON body: {title: , price: , inventory_count:}
+
+Return JSON object of product with product_id 4
