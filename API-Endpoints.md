@@ -1,7 +1,9 @@
 # Query products
 ### Endpoint
 `/products`
+
 `/products?product_id=<int>`
+
 `/products?available=<bool>`
 
 Query the database for available products or products in stock
