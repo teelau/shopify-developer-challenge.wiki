@@ -77,3 +77,15 @@ Return the sum of the total cost of all products currently in the specified shop
  `GET /shopping_carts?cart=23`
 
 Return the cost of all products currently in cart with `cart_id`: 23
+
+# Purchase items in the cart
+`/shopping_carts/purchase?cart=<int>`
+
+Complete the purchase by decreasing all inventory of products in the cart by 1 and deleting the shopping cart
+### Method Header
+`PUT`
+
+### Example:
+ `PUT /shopping_carts/purchase?cart=43`
+
+Deletes the shopping cart and decrements all inventory of products in the cart specified in `cart_id`: 43
