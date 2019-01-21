@@ -2,7 +2,7 @@
 The docker images will take care of required packages
 1. [Install Docker](https://docs.docker.com/docker-for-mac/install/)
 2. `git clone https://github.com/teelau/shopify-developer-challenge.git`
-3. run `docker-compose up`
+3. run `docker-compose up` (the first time you run this may take a minute or two to pull the container images)
 
 # Development
 All requirements for running and developing the project locally with Docker and development tools
